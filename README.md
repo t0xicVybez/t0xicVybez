@@ -79,13 +79,14 @@ Libraries you can install today. Counters are live.
 <!-- PROJECTS:START -->
 | Project | What it does | Stack | |
 |---|---|---|---|
+| [**ServerHearth**](https://github.com/t0xicVybez/ServerHearth) | Guided setup for modded Minecraft servers on Windows. Fabric, NeoForge and Forge. One file, no account. Not an official Minecraft product. | `PowerShell` | ★ 1 |
 | [**Arken-Docs**](https://github.com/t0xicVybez/Arken-Docs) | ArkenBot Documentation | `TypeScript` | ★ 1 |
 | [**fivem-discord-admin**](https://github.com/t0xicVybez/fivem-discord-admin) | — | `JavaScript` | — |
 <!-- PROJECTS:END -->
 
 <div align="right">
 <!-- UPDATED:START -->
-<sub>4 public projects · list refreshed automatically 2027-01-01</sub>
+<sub>5 public projects · list refreshed automatically 2027-01-02</sub>
 <!-- UPDATED:END -->
 </div>
 
